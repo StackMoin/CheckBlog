@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="60" viewBox="0 0 260 60" fill="none">
+  <!-- Light green box -->
+  <rect x="0" y="5" width="50" height="50" rx="12" fill="#4CAF50"/>
+
+  <!-- White checkmark -->
+  <path d="M15 30L22 37L35 22" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Checkblog text -->
+  <text x="65" y="40" font-family="Segoe UI, sans-serif" font-size="28" fill="#222222" font-weight="600">
+    Checkblog
+  </text>
+</svg>

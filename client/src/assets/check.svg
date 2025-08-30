@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40" fill="none">
+  <!-- Green rounded square -->
+  <rect x="0" y="0" width="40" height="40" rx="10" fill="#4CAF50"/>
+  
+  <!-- White checkmark (scaled to fit) -->
+  <path d="M12 21L17 26L28 14" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
